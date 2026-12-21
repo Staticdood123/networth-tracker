@@ -3,7 +3,7 @@
 A private, offline, mobile-first app for tracking your net worth, monthly bills, debts, goals, trading rules and day-trade P&L.
 It's 100% client-side: no server of its own, no tracking. Data lives on your device, with optional encrypted backup to your own GitHub account.
 
-**Live app:** https://wesleyplowmanjr-netizen.github.io/networth-tracker/ · **Guide to send to friends:** [GUIDE.txt](GUIDE.txt)
+> **This app has moved to https://stackbook.us.com** and is now called **Stackbook**. This repository is frozen and the old address (`…github.io/networth-tracker/`) will be retired. Users of the old address see a notice with the steps to move their data: save a backup file here, add the new address to the Home Screen, then Settings → Restore from a backup file.
 
 ## Tabs
 
